@@ -1,7 +1,7 @@
 <!-- TODO before pushing: replace YOUR_LINKEDIN_ID, YOUR_LEETCODE_ID and SEATLOCK_DEMO_URL below -->
 
 <h1 align="center">Hi, I'm Prajjwal Pathak 👋</h1>
-<h3 align="center">Backend Engineer · Java & Spring Boot · Distributed Systems</h3>
+<h3 align="center">Backend Engineer · Java & Spring Boot</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/YOUR_LINKEDIN_ID"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"/></a>
@@ -24,7 +24,7 @@
 
 ### 🚀 Featured projects
 
-#### 🎟️ [SeatLock](https://github.com/prajjwalpathak/SeatLock): Flash-sale ticket booking platform · [Live demo](SEATLOCK_DEMO_URL)
+#### 🎟️ [SeatLock](https://github.com/prajjwalpathak/SeatLock): Flash-sale ticket booking platform · [Live demo](https://seatlock-nu.vercel.app/events)
 `Java` `Spring Boot` `PostgreSQL` `Redis` `WebSocket` `React` `Docker`
 
 - **0 double-sold seats** across 200-user concurrent races and k6 load tests (500 users fighting for 10 seats), using atomic multi-seat holds with Redis Lua scripts and a PostgreSQL partial unique index
